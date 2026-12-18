@@ -5,9 +5,9 @@ title: Outer Hex
 summary: A turn-based tactical deckbuilding expedition across a dangerous hex-grid frontier
 platform: PC · Godot 4, C#
 logo: assets/images/projects/Carts3D/EarlyScreenshot.png
-date: 2026-08-17
+date: 2026-10-15
 start_date: 2026-08-09
-ongoing: true
+end_date: 2026-10-15
 ---
 
 ## Project Overview
@@ -47,10 +47,6 @@ The current focus is a complete single-player expedition: tactical combat, fog-o
 
 ## Reflection
 
-Outer Hex has grown from an early RTS and deck-building experiment into a more focused turn-based tactics game. The central idea is still the relationship between a deterministic card cycle and strategic growth, but cards now shape moment-to-moment decisions on the battlefield while unit activations and a global Recruit action provide the basic structure.
+Outer Hex grew from an early RTS and deck-building experiment into a focused turn-based tactics prototype. The central idea was the relationship between a deterministic card cycle and strategic growth, with cards shaping moment-to-moment decisions on the battlefield while unit activations and a global Recruit action provided the basic structure.
 
-The project is ongoing, and its design continues to evolve through implementation and playtesting. I enjoy using it to explore how readable enemy intentions, a shared tactical and strategic map, and careful card sequencing can make each turn feel consequential.
-
-### Source Code
-
-You can follow the project's development on [GitHub](https://github.com/FlorisDeVries/outer-hex).
+I wrapped up the prototype in October 2026 after exploring how readable enemy intentions, a shared tactical and strategic map, and careful card sequencing interact—and carried the Godot 4 and C# lessons straight into my next game project, [Wickhollow](/projects/wickhollow.html).
