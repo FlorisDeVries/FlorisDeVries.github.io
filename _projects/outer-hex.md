@@ -5,9 +5,9 @@ title: Outer Hex
 summary: A turn-based tactical deckbuilding expedition across a dangerous hex-grid frontier
 platform: PC · Godot 4, C#
 logo: assets/images/projects/Carts3D/EarlyScreenshot.png
-date: 2026-10-15
+date: 2026-12-22
 start_date: 2026-08-09
-end_date: 2026-10-15
+ongoing: true
 ---
 
 ## Project Overview
@@ -43,10 +43,8 @@ Exploration develops both the deck and the roster. Dispatches offer a choice of 
 
 Outer Hex is built in **Godot 4** as a 3D project with **C#/.NET** scripting. Its current visual direction pairs a low-poly world with a clean geometric interface. The core game uses a command-driven architecture, with reversible actions and history supporting undo and redo during a run.
 
-The current focus is a complete single-player expedition: tactical combat, fog-of-war exploration, card and roster progression, outposts, enemy raids, and a final boss. Two handcrafted maps share the same core content while offering different routes and spatial choices. Procedural maps, multiplayer, and broad meta-progression are outside the current slice.
+The current focus is a full single-player Steam v1 release: 4 handcrafted frontier maps plus a guided tutorial, 5 playable Expedition Doctrines, a 25+ card tactical pool with Field Shop card removal, 19 handcrafted Tactical Challenges with par tracking, and an unlockable Frontier Heat (0–5) difficulty ladder.
 
 ## Reflection
 
-Outer Hex grew from an early RTS and deck-building experiment into a focused turn-based tactics prototype. The central idea was the relationship between a deterministic card cycle and strategic growth, with cards shaping moment-to-moment decisions on the battlefield while unit activations and a global Recruit action provided the basic structure.
-
-I wrapped up the prototype in October 2026 after exploring how readable enemy intentions, a shared tactical and strategic map, and careful card sequencing interact—and carried the Godot 4 and C# lessons straight into my next game project, [Wickhollow](/projects/wickhollow.html).
+Outer Hex grew from an early RTS and deck-building experiment into a focused turn-based tactics game under **Floris DEV**. After validating the core deterministic card cycle and telegraphed intent rules, I brought the project back into active development alongside [Wickhollow](/projects/wickhollow.html) for a dedicated Steam release.

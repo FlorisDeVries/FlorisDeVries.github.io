@@ -77,10 +77,19 @@ $nav-bar-color: rgba(0, 0, 0, 0.8);
 }
 
 .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     font-size: 25px;
     color: $primary-color;
     font-weight: 600;
     transition: 0.3s ease;
+}
+
+.logo-emblem {
+    height: 36px;
+    width: auto;
+    display: block;
 }
 
 .logo:hover {
